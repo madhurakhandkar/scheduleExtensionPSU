@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "LionPATH Course Highlighter",
+  "version": "1.0",
+  "description": "Automatically highlights specific courses in LionPATH without clicking.",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.lionpath.psu.edu/*",
+        "*://*.collegescheduler.com/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ]
+}
